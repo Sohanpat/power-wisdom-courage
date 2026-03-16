@@ -1,0 +1,17 @@
+Running TriangleNumberCalculator tests...
+
+  PASS  value(1) = 1
+  PASS  value(2) = 3
+  PASS  value(3) = 6
+  PASS  value(4) = 10
+  PASS  value(10) = 55
+  PASS  add(1,1) = 2
+  PASS  add(2,3) = 9
+  PASS  add(4,2) = 13
+  PASS  add(3,5) == add(5,3)
+  PASS  subtract(1,1) = 0
+  PASS  subtract(2,3) = -3
+  PASS  subtract(4,2) = 7
+  PASS  subtract(2,4) = -7
+
+Results: 13 passed, 0 failed out of 13 tests.
